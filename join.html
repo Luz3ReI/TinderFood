@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entrar a una sala - TinderFood</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container form-container">
+    <h1>Entrar a una sala</h1>
+    <form id="joinForm">
+      <input type="text" id="roomCode" placeholder="Código de sala" required />
+      <button type="submit">Entrar</button>
+    </form>
+  </div>
+  <script>
+    document.getElementById('joinForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const roomCode = document.getElementById('roomCode').value.trim();
+      if (roomCode) {
+        localStorage.setItem('roomCode', roomCode);
+        window.location.href = 'index.html';
+      }
+    });
+  </script>
+</body>
+</html>
