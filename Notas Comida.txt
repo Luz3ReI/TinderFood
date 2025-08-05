@@ -1,0 +1,36 @@
+Imágenes
+{ nombre: "Tacos", img: "comida/tacos.jpg" },
+  { nombre: "Sushi", img: "comida/sushi.jpg" },
+  { nombre: "Pizza", img: "comida/pizza.jpg" },
+  { nombre: "Pozole", img: "comida/pozole.jpg" },
+  { nombre: "Birria", img: "comida/birria.jpg" },
+  { nombre: "Ramen", img: "comida/ramen.jpg" },
+  { nombre: "Hamburguesas", img: "comida/hamburguesa.jpg" },
+  { nombre: "Enchiladas", img: "comida/enchiladas.jpg" },
+  { nombre: "Comida china", img: "comida/comida-china.jpg" },
+  { nombre: "Pambazo", img: "comida/pambazo.jpg" }
+
+
+
+Tacos - Foto de <a href="https://unsplash.com/es/@christine_siracusa?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Christine Siracusa</a> en <a href="https://unsplash.com/es/fotos/taco-con-rodajas-de-limon-vzX2rgUbQXM?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+      
+Sushi - Foto de <a href="https://unsplash.com/es/@thony_espi?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Anthony Espinosa</a> en <a href="https://unsplash.com/es/fotos/sushi-en-bandeja-de-madera-marron-InCMGusiAvA?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+      
+
+Pizza - Foto de <a href="https://unsplash.com/es/@fatimaakram?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Fatima Akram</a> en <a href="https://unsplash.com/es/fotos/pizza-de-pepperoni-uU0Anw-8Vsg?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+      
+
+Birria - Foto de <a href="https://unsplash.com/es/@nahimaaparicio?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Nahima Aparicio</a> en <a href="https://unsplash.com/es/fotos/una-persona-sosteniendo-un-plato-de-comida-mVFWnSFLT4Y?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+      
+
+Ramen - Imagen de <a href="https://pixabay.com/es/users/joannawielgosz-168212/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=7238669">Joanna Wielgosz</a> en <a href="https://pixabay.com/es//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=7238669">Pixabay</a>
+
+Hamburguesa - Foto de <a href="https://unsplash.com/es/@shootdelicious?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Eiliv Aceron</a> en <a href="https://unsplash.com/es/fotos/hamburguesa-con-lechuga-y-tomate-uBigm8w_MpA?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+      
+
+
+Comida China - Foto de <a href="https://unsplash.com/es/@israelalbornoz?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Israel Albornoz</a> en <a href="https://unsplash.com/es/fotos/alimentos-cocinados-en-bandeja-rectangular--SsC5Fpp-9o?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+      
+
+
+
